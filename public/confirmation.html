@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تأكيد التسجيل — حاضر</title>
+    <meta name="description" content="تم تسجيلك بنجاح. احتفظ برمز التسجيل الخاص بك." />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="حاضر — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">ح</span>
+          <span class="brand-name">حاضر</span>
+        </a>
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <a class="nav-link" href="/">الفعاليات</a>
+          <a class="nav-link nav-link-muted" href="/admin/login.html">دخول المنظّم</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page container narrow">
+      <section id="confirm-card" class="card confirm-card" hidden>
+        <div class="confirm-icon" aria-hidden="true">
+          <span></span>
+        </div>
+        <p class="eyebrow">تم التسجيل</p>
+        <h1>أنت على القائمة!</h1>
+        <p class="confirm-text">
+          سجّلناك بنجاح في
+          <strong id="confirm-event-title"></strong>.
+        </p>
+
+        <div class="code-box">
+          <span class="code-label">رمز التسجيل</span>
+          <code id="confirm-code" class="code-value"></code>
+          <button id="copy-code" type="button" class="btn btn-ghost btn-sm">نسخ الرمز</button>
+          <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <p class="note">احتفظ بهذا الرمز، ويمكنك إظهاره عند حضور الفعالية.</p>
+        <a class="btn btn-block" href="/">تصفّح فعاليات أخرى</a>
+      </section>
+
+      <section id="empty-card" class="card empty-card" hidden>
+        <div class="empty-icon" aria-hidden="true">؟</div>
+        <h1>لا يوجد تسجيل لعرضه</h1>
+        <p>افتح صفحة التأكيد من رابط التسجيل الصحيح، أو سجّل في فعالية جديدة.</p>
+        <a class="btn" href="/">العودة إلى الفعاليات</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>حاضر — فعاليات تُحضرها، أفكار تبقى.</p>
+        <a href="/admin/login.html">دخول المنظّم</a>
+      </div>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/confirmation.js"></script>
+  </body>
+</html>

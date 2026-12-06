@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>تفاصيل الفعالية — حاضر</title>
+    <meta name="description" content="تفاصيل الفعالية ونموذج التسجيل في منصة حاضر." />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="حاضر — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">ح</span>
+          <span class="brand-name">حاضر</span>
+        </a>
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <a class="nav-link" href="/">الفعاليات</a>
+          <a class="nav-link nav-link-muted" href="/admin/login.html">دخول المنظّم</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page container">
+      <a class="back-link" href="/">→ العودة إلى الفعاليات</a>
+      <div id="event-root" aria-live="polite">
+        <div class="loading">جارٍ تحميل الفعالية…</div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>حاضر — فعاليات تُحضرها، أفكار تبقى.</p>
+        <a href="/admin/login.html">دخول المنظّم</a>
+      </div>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/event.js"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>لوحة التحكم — حاضر</title>
+    <meta name="description" content="لوحة تحكم منظّم فعاليات حاضر." />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="admin-body">
+    <header class="site-header admin-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="حاضر — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">ح</span>
+          <span class="brand-name">حاضر</span>
+        </a>
+        <div class="admin-actions">
+          <span class="admin-chip">لوحة التحكم</span>
+          <button id="logout-btn" type="button" class="btn btn-ghost btn-sm">
+            تسجيل الخروج
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page container admin-page">
+      <div class="admin-head">
+        <div>
+          <p class="eyebrow">إدارة الفعاليات</p>
+          <h1>لوحة التحكم</h1>
+          <p class="section-sub">أضف الفعاليات، عدّلها، وتابع المسجّلين.</p>
+        </div>
+        <a class="btn btn-ghost" href="/">عرض الموقع</a>
+      </div>
+
+      <div id="flash" class="flash" role="status" aria-live="polite" hidden></div>
+
+      <div class="admin-grid">
+        <section class="card form-card" aria-labelledby="event-form-title">
+          <div class="section-head compact">
+            <div>
+              <h2 id="event-form-title">إضافة فعالية</h2>
+              <p class="section-sub">كل الحقول مطلوبة.</p>
+            </div>
+          </div>
+
+          <form id="event-form" class="stack" novalidate>
+            <input type="hidden" id="event-id" />
+            <div class="field">
+              <label for="title">عنوان الفعالية</label>
+              <input id="title" name="title" type="text" maxlength="120" required />
+            </div>
+            <div class="field">
+              <label for="description">الوصف</label>
+              <textarea id="description" name="description" rows="4" maxlength="2000" required></textarea>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="date">التاريخ والوقت</label>
+                <input id="date" name="date" type="datetime-local" required />
+              </div>
+              <div class="field">
+                <label for="capacity">السعة</label>
+                <input
+                  id="capacity"
+                  name="capacity"
+                  type="number"
+                  min="1"
+                  max="100000"
+                  step="1"
+                  inputmode="numeric"
+                  required
+                />
+              </div>
+            </div>
+            <div class="field">
+              <label for="location">المكان</label>
+              <input id="location" name="location" type="text" maxlength="200" required />
+            </div>
+
+            <p id="form-error" class="form-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button id="submit-btn" type="submit" class="btn">إضافة الفعالية</button>
+              <button id="cancel-edit" type="button" class="btn btn-ghost" hidden>
+                إلغاء التعديل
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="card events-admin" aria-labelledby="admin-events-title">
+          <div class="section-head compact">
+            <div>
+              <h2 id="admin-events-title">الفعاليات</h2>
+              <p class="section-sub">القادمة والمنتهية.</p>
+            </div>
+            <span id="admin-events-count" class="pill" aria-live="polite"></span>
+          </div>
+          <div id="admin-events" class="admin-events" aria-live="polite">
+            <div class="loading">جارٍ تحميل الفعاليات…</div>
+          </div>
+        </section>
+      </div>
+
+      <section
+        id="registrants-section"
+        class="card registrants-card"
+        aria-labelledby="registrants-title"
+        hidden
+      >
+        <div class="section-head compact">
+          <div>
+            <h2 id="registrants-title">المسجّلون</h2>
+            <p id="registrants-subtitle" class="section-sub"></p>
+          </div>
+          <button id="close-registrants" type="button" class="btn btn-ghost btn-sm">
+            إغلاق
+          </button>
+        </div>
+        <div id="registrants-list" class="registrants-list" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>حاضر — لوحة المنظّم.</p>
+        <a href="/">الموقع العام</a>
+      </div>
+    </footer>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/admin-dashboard.js"></script>
+  </body>
+</html>

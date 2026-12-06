@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>دخول المنظّم — حاضر</title>
+    <meta name="description" content="تسجيل دخول منظّم الفعاليات إلى لوحة تحكم حاضر." />
+    <meta name="robots" content="noindex" />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body class="auth-body">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="حاضر — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">ح</span>
+          <span class="brand-name">حاضر</span>
+        </a>
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <a class="nav-link" href="/">الفعاليات</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page container auth-main">
+      <section class="card auth-card">
+        <div class="auth-icon" aria-hidden="true">
+          <span class="lock-body"></span>
+          <span class="lock-shackle"></span>
+        </div>
+        <p class="eyebrow">مساحة خاصة</p>
+        <h1>دخول المنظّم</h1>
+        <p class="section-sub">
+          أدخل كلمة المرور للوصول إلى إدارة الفعاليات والمسجّلين.
+        </p>
+
+        <form id="login-form" class="stack" novalidate>
+          <div class="field">
+            <label for="password">كلمة المرور</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              aria-describedby="login-error"
+            />
+          </div>
+          <p id="login-error" class="form-error" role="alert" hidden></p>
+          <button id="login-submit" type="submit" class="btn btn-block">
+            تسجيل الدخول
+          </button>
+        </form>
+
+        <p class="auth-note">هذه الصفحة للمنظّم فقط. لا تملك حسابًا؟ لا تحتاج حسابًا للتسجيل في الفعاليات.</p>
+      </section>
+
+      <a class="back-link auth-back" href="/">→ العودة إلى الموقع</a>
+    </main>
+
+    <script src="/js/common.js"></script>
+    <script src="/js/admin-login.js"></script>
+  </body>
+</html>
